@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+*.translation
+export_presets.cfg
+
+# Imported / temp files
+*.import
+*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
